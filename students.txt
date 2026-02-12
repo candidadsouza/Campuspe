@@ -1,0 +1,2 @@
+STU-202602-32548 | Candida | candida@gmail.com | 9845698456 |  Bash Scripting | 2026-02-11  12:54:48
+STU-202602-23273 | abc | abc@gmail.com | 1234567889 |   | 2026-02-11  12:58:17
